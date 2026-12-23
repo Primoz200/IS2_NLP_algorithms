@@ -1,0 +1,4 @@
+labels,accuracy,precision,recall,f1,predicted as phishing,time (s)
+phishing email / legitimate email,0.636,0.58,0.293,0.389,0.2,67.116
+"An email that contains signs of dangerous behaviour, phishing, or other similar scams, that have malicious intent towards the reciever / A normal, safe email, with no possiblity of danger",0.386,0.389,0.97,0.556,0.986,71.006
+unsafe email / safe email,0.59,0.441,0.131,0.202,0.118,67.99

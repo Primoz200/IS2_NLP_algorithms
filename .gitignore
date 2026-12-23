@@ -1,1 +1,5 @@
-data/
+models/
+results/
+data/*
+!data/*_preds.csv
+!data/*_results.csv

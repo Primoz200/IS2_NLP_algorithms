@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,training time (s)
+DistilBERT fine-tuned (lr=5e-05),0.9894,0.9838,0.9878,0.9858,528.2974
